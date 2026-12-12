@@ -12,8 +12,8 @@ info:
   models:
     - model: |
         <script type="syntaxhighlighter" class="brush: python"><![CDATA[
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py
+        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md (link no longer available)
+        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py (link no longer available)
         # sudo apt install portaudio19-dev libespeak-dev
         # on mac: brew install portaudio
         # pip3 install pyaudio pyttsx3 speechrecognition
@@ -79,4 +79,4 @@ tags:
   
 ---
 
-Adapted from [Dr. Alvin Grissom's 2020 HCI course](https://github.com/acgrissom/courses/blob/master/2020-hci/syllabus.md)
+Adapted from Dr. Alvin Grissom's 2020 HCI course (link no longer available)
