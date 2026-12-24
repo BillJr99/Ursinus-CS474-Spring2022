@@ -13,7 +13,7 @@ info:
       title: "Robot Rights? Let's Talk about Human Welfare Instead"       
   models:
     - model: |
-        Robot Rights stock image from istockphoto.com (link no longer available)
+        Robot Rights stock image from istockphoto.com
       title: "Robot Rights"
       questions:
         - "Why do robots need rights to protect them?"

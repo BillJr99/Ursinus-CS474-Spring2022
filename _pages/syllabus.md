@@ -669,4 +669,4 @@ university:
   
 ---
 
-Welcome to CS474!  Some material has been adapted from Dr. Alvin Grissom's 2020 HCI course (link no longer available).
+Welcome to CS474!  Some material has been adapted from Dr. Alvin Grissom's 2020 HCI course.

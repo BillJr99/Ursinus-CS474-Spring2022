@@ -26,9 +26,7 @@ info:
         - "An A/B test evaluates if one call to action is more effective than another.  How might you employ this in a software system to evaluate different user interface designs or workflows?"
         - "What would likely happen in these studies if all the stakeholders in a medical application UX study had the same job title?"
       embed: |
-        (link no longer available)
         <br>
-        (link no longer available)
         
 tags:
   - design
